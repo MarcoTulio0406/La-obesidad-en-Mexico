@@ -2,7 +2,7 @@
 
 
 # Pregunta a resolver con el analisis de datos
-¿Por que la obesidad tiene un gran porcentaje en México?
+¿Por qué la obesidad sigue aumentando en México a pesar de campañas de prevención y acceso a información sobre hábitos saludables?
 
 # Datos y fuentes a utilizar
 Estadísticas de prevalencia de obesidad por grupo de edad y género.
