@@ -1,4 +1,5 @@
 # La-obesidad-en-Mexico
+![Texto alternativo](https://cdn-3.expansion.mx/dims4/default/dd79dd7/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F36%2Fcb%2F5d3bf5384070b9e59b42ad28d8f9%2Fmexico-gordo-1.jpg)
 
 
 # Pregunta a resolver con el analisis de datos
